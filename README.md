@@ -40,9 +40,9 @@
 ### *Windows 10 LTSC 2019 x64 zh-Hans*
 
 <!-- win10-ltsc2019-x64 -->
-[17763.9488.261112-0041.RS5_RELEASE_SVC_IM_CLIENT_X64FRE_ZH-CN_0587742a.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsc2019-x64)
+[17763.9623.261207-0934.RS5_RELEASE_SVC_PROD1_CLIENT_X64FRE_ZH-CN_e9a7efbf.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsc2019-x64)
 
-(2026-11-29 23:52:03 UTC)
+(2026-12-10 14:35:40 UTC)
 <!-- /win10-ltsc2019-x64 -->
 
 ---
