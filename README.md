@@ -51,9 +51,9 @@
 ### *Windows 10 LTSB 2016 x64 zh-Hans*
 
 <!-- win10-ltsb2016-x64 -->
-[14393.9688.261109-0117.RS1_RELEASE_CLIENT_X64FRE_ZH-CN_24c6a870.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsb2016-x64)
+[14393.9782.261204-1949.RS1_RELEASE_CLIENT_X64FRE_ZH-CN_2c2deb1a.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsb2016-x64)
 
-(2026-11-29 23:43:02 UTC)
+(2026-12-10 14:30:25 UTC)
 <!-- /win10-ltsb2016-x64 -->
 ---
 
