@@ -32,9 +32,9 @@
 ### *Windows 10 LTSC 2021 x64 zh-Hans*
 
 <!-- win10-ltsc2021-x64 -->
-[19044.7940.261204-2012.21H2_RELEASE_SVC_PROD1_CLIENT_X64FRE_ZH-CN_3d5ffbfd.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsc2021-x64)
+[19044.7943.261209-1700.21H2_RELEASE_SVC_IM_CLIENT_X64FRE_ZH-CN_8191123f.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win10-ltsc2021-x64)
 
-(2026-12-10 15:02:55 UTC)
+(2026-12-14 13:22:23 UTC)
 <!-- /win10-ltsc2021-x64 -->
 
 ---
