@@ -12,9 +12,9 @@
 ### *Windows 11 LTSC 2024 x64 zh-Hans*
 
 <!-- win11-ltsc2024-x64 -->
-[26300.10248.261204-2009.26H2_GE_RELEASE_SVC_PROD1_CLIENT_X64FRE_ZH-CN_70c59d09.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win11-ltsc2024-x64)
+[26300.10253.261210-0724.26H2_GE_RELEASE_SVC_IM_CLIENT_X64FRE_ZH-CN_1ac630f2.ISO](https://github.com/vaesn/win-iso-forge/releases/tag/win11-ltsc2024-x64)
 
-(2026-12-10 14:31:13 UTC)
+(2026-12-14 13:22:32 UTC)
 <!-- /win11-ltsc2024-x64 -->
 
 ---
