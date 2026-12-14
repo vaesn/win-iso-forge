@@ -1,0 +1,8 @@
+<metalink xmlns="urn:ietf:params:xml:ns:metalink"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
+	<file name="windows10.0-kb5137289-x86-ndp48_992ace88d0a02e9dbdbf996b155fdb4d27550ddd.msu">
+		<language>neutral</language>
+		<hash type="sha-1">992ace88d0a02e9dbdbf996b155fdb4d27550ddd</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137289-x86-ndp48_992ace88d0a02e9dbdbf996b155fdb4d27550ddd.msu</url>
+	</file>
+</metalink>

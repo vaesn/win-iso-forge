@@ -73,16 +73,16 @@
 
 
 
-|Name|Internal Version (Last Updated: December 1, 2026)|
+|Name|Internal Version (Last Updated: December 14, 2026)|
 |---|---|
-|**Windows 10 Enterprise LTSB 2016, Windows Server 2016**|**Build 14393.0**|
-|**Windows 10 Enterprise LTSC 2019, Windows Server 2019**|**Build 17763.0 (2024-6, Arm Version EOL)**|
-|**Windows 10 22H2, Windows 10 Enterprise LTSC 2021**|**Build 1904x.0**|
-|**Windows Server 2022**|**Build 20348.0**|
-|**Windows 11 23H2**|**Build 22631.0**|
-|**Windows Server 2025**|**Build 26100.0**|
-|**Windows 11 26H1**|**Build 28000.0 (x64 Version is not recommended)**|
-|**Windows 11 26H2, Windows 11 Enterprise LTSC 2024**|**Build 26300.0**|
+|**Windows 10 Enterprise LTSB 2016, Windows Server 2016**|**Build 14393.9784**|
+|**Windows 10 Enterprise LTSC 2019, Windows Server 2019**|**Build 17763.9625 (2024-6, Arm Version EOL)**|
+|**Windows 10 22H2, Windows 10 Enterprise LTSC 2021**|**Build 1904x.7943**|
+|**Windows Server 2022**|**Build 20348.6019**|
+|**Windows 11 23H2**|**Build 22631.7714**|
+|**Windows Server 2025**|**Build 26100.34034**|
+|**Windows 11 26H1**|**Build 28000.3784 (x64 Version is not recommended)**|
+|**Windows 11 26H2, Windows 11 Enterprise LTSC 2024**|**Build 26300.10253**|
 
 
 

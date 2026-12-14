@@ -1,0 +1,11 @@
+<metalink xmlns="urn:ietf:params:xml:ns:metalink"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
+	<file name="windows11.0-kb5127692-arm64-ndp481_b7e62c40828ab54a40d4a6dfd58667b8218fd778.msu">
+		<hash type="sha-1">b7e62c40828ab54a40d4a6dfd58667b8218fd778</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/8a1831e2-ef0e-4122-814d-5e56ebc7fe38/public/windows11.0-kb5127692-arm64-ndp481_b7e62c40828ab54a40d4a6dfd58667b8218fd778.msu</url>
+	</file>
+	<file name="windows11.0-kb5136483-arm64_76bb3daa257adaf21b557b806f6869b16867a6d5.msu">
+		<hash type="sha-1">76bb3daa257adaf21b557b806f6869b16867a6d5</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/6a0fc890-ecf8-47bf-ae0d-237b882bd5ba/public/windows11.0-kb5136483-arm64_76bb3daa257adaf21b557b806f6869b16867a6d5.msu</url>
+	</file>
+</metalink>
