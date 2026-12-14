@@ -1,0 +1,95 @@
+name: update-meta4
+
+on:
+  schedule:
+    - cron: '11,56 */3 * * 2-5'
+  workflow_dispatch:
+  push:
+    paths:
+      - meta4/
+      - update-meta4.ps1
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  generate:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: 1. Build cache
+        uses: actions/cache@v6
+        with:
+          path: .meta4-build-cache.json
+          key: meta4-build-cache-${{ github.run_id }}
+          restore-keys: |
+            meta4-build-cache-
+
+      - name: 2. Run Update-Meta4.ps1
+        id: meta4
+        shell: pwsh
+        run: |
+          .\update-meta4.ps1
+        
+      - name: 3. Check for changes
+        id: git-check
+        shell: pwsh
+        run: |
+          $diff = git status --porcelain
+          $diff
+          if ($diff) { echo "changed=true" >> $env:GITHUB_OUTPUT } else { echo "changed=false" >> $env:GITHUB_OUTPUT }
+          if (git status --porcelain -- meta4/) { echo "scripts=true" >> $env:GITHUB_OUTPUT } else { echo "scripts=false" >> $env:GITHUB_OUTPUT }
+          
+      - name: 4. Commit & Push
+        if: steps.git-check.outputs.changed == 'true'
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add meta4/ README.md
+          git commit -m "auto: update meta4 at $(Get-Date -Format 'yyyy-MM-dd HH:mm')"
+          git push
+            
+      - name: 5. Delete past completed runs of this workflow
+        if: ${{ success() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh run list \
+            --repo "${{ github.repository }}" \
+            --workflow "${{ github.workflow }}" \
+            --limit 20 \
+            --json databaseId,status \
+            --jq '.[] | select(.status=="completed") | .databaseId' | while read -r run_id; do
+              if [ -z "$run_id" ]; then continue; fi
+              if [ "$run_id" = "${{ github.run_id }}" ]; then continue; fi
+              gh run delete "$run_id" --repo "${{ github.repository }}" || true
+            done
+
+      - name: 6. Trigger win_iso_build
+        if: steps.git-check.outputs.scripts == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          gh workflow run build-win10-22h2-x64.yml --ref ${{ github.ref_name }}
+          echo "Dispatched build-win10-22h2-x64.yml"
+          gh workflow run build-win10-ltsb2016-x64.yml --ref ${{ github.ref_name }}
+          echo "Dispatched build-win10-ltsb2016-x64.yml"
+          gh workflow run build-win10-ltsc2019-x64.yml --ref ${{ github.ref_name }}
+          echo "Dispatched build-win10-ltsc2019-x64.yml"
+          gh workflow run build-win10-ltsc2021-x64.yml --ref ${{ github.ref_name }}
+          echo "Dispatched build-win10-ltsc2021-x64.yml"
+          gh workflow run build-win11-ltsc2024-x64.yml --ref ${{ github.ref_name }}
+          echo "Dispatched build-win11-ltsc2024-x64.yml"
+          
